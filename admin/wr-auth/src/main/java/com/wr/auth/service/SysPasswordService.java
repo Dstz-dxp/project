@@ -34,8 +34,7 @@ public class SysPasswordService {
      * @param username 用户名
      * @return 缓存键key
      */
-    private String getCacheKey(String username)
-    {
+    private String getCacheKey(String username) {
         return CacheConstants.PWD_ERR_CNT_KEY + username;
     }
 
@@ -50,7 +49,7 @@ public class SysPasswordService {
 
         if (retryCount >= Integer.valueOf(maxRetryCount).intValue()) {
             String errMsg = String.format("密码输入错误%s次，帐户锁定%s分钟", maxRetryCount, lockTime);
-            recordLogService.recordLoginInfo(username, userType, Constants.LOGIN_FAIL,errMsg);
+            recordLogService.recordLoginInfo(username, userType, Constants.LOGIN_FAIL, errMsg);
             throw new ServiceException(errMsg);
         }
 
@@ -59,8 +58,7 @@ public class SysPasswordService {
             recordLogService.recordLoginInfo(username, userType, Constants.LOGIN_FAIL, String.format("密码输入错误%s次", retryCount));
             redisService.setCacheObject(getCacheKey(username), retryCount, lockTime, TimeUnit.MINUTES);
             throw new ServiceException("用户不存在/密码错误");
-        }
-        else {
+        } else {
             clearLoginRecordCache(username);
         }
     }

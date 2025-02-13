@@ -21,7 +21,7 @@ import org.springframework.stereotype.Component;
  * @Desc: 记录日志方法
  */
 @Component
-@RequiredArgsConstructor(onConstructor_ = {@Autowired} )
+@RequiredArgsConstructor(onConstructor_ = {@Autowired})
 public class SysRecordLogService {
     private final RemoteLogSysService remoteLogSysService;
     private final RemoteLogEstateService remoteLogEstateService;
@@ -30,10 +30,11 @@ public class SysRecordLogService {
 
     /**
      * 记录登录信息
+     *
      * @param username 用户名
      * @param userType 用户类型
-     * @param status 状态
-     * @param message 消息内容
+     * @param status   状态
+     * @param message  消息内容
      * @return
      */
     public void recordLoginInfo(String username, String userType, String status, String message) {
@@ -47,13 +48,13 @@ public class SysRecordLogService {
         } else if (Constants.LOGIN_FAIL.equals(status)) {
             logininfor.setStatus(Constants.LOGIN_FAIL_STATUS);
         }
-        if(UserConstants.USER_SYS.equals(userType)){
+        if (UserConstants.USER_SYS.equals(userType)) {
             remoteLogSysService.saveSysLoginInfo(logininfor, SecurityConstants.INNER);
-        } else if(UserConstants.USER_ESTATE.equals(userType)){
+        } else if (UserConstants.USER_ESTATE.equals(userType)) {
             remoteLogEstateService.saveEstateLoginInfo(logininfor, SecurityConstants.INNER);
-        } else if(UserConstants.USER_AI_IOT.equals(userType)){
+        } else if (UserConstants.USER_AI_IOT.equals(userType)) {
             remoteLogAiIotService.saveAiIotLoginInfo(logininfor, SecurityConstants.INNER);
-        } else if(UserConstants.USER_GOVERN.equals(userType)){
+        } else if (UserConstants.USER_GOVERN.equals(userType)) {
             remoteLogGovernService.saveGovernLoginInfo(logininfor, SecurityConstants.INNER);
         }
     }

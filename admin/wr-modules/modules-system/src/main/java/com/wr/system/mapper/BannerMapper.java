@@ -17,5 +17,5 @@ public interface BannerMapper extends BaseMapper<Banner> {
     /*
      * 查询列表
      * */
-    List<Banner> selectListByestateId(@Param("estateId") Long estateId, @Param("type")String type ) ;
+    List<Banner> selectListByestateId(@Param("estateId") Long estateId, @Param("type") String type);
 }
