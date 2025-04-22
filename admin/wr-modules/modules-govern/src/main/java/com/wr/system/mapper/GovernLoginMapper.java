@@ -12,6 +12,7 @@ import java.util.List;
 public interface GovernLoginMapper {
     /**
      * 添加登录记录
+     *
      * @param logininfor
      * @return java.lang.Integer
      */
@@ -19,6 +20,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据id查询用户
+     *
      * @param userId
      * @return com.wr.remote.domain.SysUser
      */
@@ -26,6 +28,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据登录名查询用户信息
+     *
      * @param username
      * @return com.wr.remote.domain.SysUser
      */
@@ -33,6 +36,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据id查询物业对应的部门
+     *
      * @param estateId 物业id
      * @return {@link Estate}
      * @ver v1.0.0
@@ -41,6 +45,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据部门id查询对应的物业id
+     *
      * @param deptId 部门id
      * @return {@link Long}
      * @ver v1.0.0
@@ -49,6 +54,7 @@ public interface GovernLoginMapper {
 
     /**
      * 查询当前登录人所在物业id
+     *
      * @param deptId 当前登录人所在物业id
      * @return java.lang.Long
      */
@@ -56,6 +62,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据当前登录人所在id查询部门
+     *
      * @param deptId 登录人所在id
      * @return com.wr.remote.domain.SysDept
      */
@@ -63,6 +70,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据用户ID查询角色
+     *
      * @param userId
      * @return java.util.List<com.wr.remote.domain.SysRole>
      */
@@ -70,6 +78,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据角色ID查询权限
+     *
      * @param roleId
      * @return java.util.List<java.lang.String>
      */
@@ -77,6 +86,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据角色ID查询权限
+     *
      * @param roleId
      * @return java.util.List<java.lang.String>
      */
@@ -84,6 +94,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据用户ID查询权限
+     *
      * @param userId
      * @return java.util.List<java.lang.String>
      */
@@ -91,6 +102,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据用户ID查询权限
+     *
      * @param userId
      * @return java.util.List<java.lang.String>
      */
@@ -98,12 +110,14 @@ public interface GovernLoginMapper {
 
     /**
      * 查询所有菜单
+     *
      * @return java.util.List<com.wr.remote.domain.SysMenu>
      */
     List<SysMenu> selectMenuTreeAll();
 
     /**
      * 根据用户查询菜单
+     *
      * @param userId
      * @return java.util.List<com.wr.remote.domain.SysMenu>
      */
@@ -111,6 +125,7 @@ public interface GovernLoginMapper {
 
     /**
      * 根据用户查询菜单
+     *
      * @param userId
      * @return java.util.List<com.wr.remote.domain.SysMenu>
      */

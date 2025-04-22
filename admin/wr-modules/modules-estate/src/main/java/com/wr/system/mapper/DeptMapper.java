@@ -7,15 +7,15 @@ import java.util.List;
 
 /**
  * 部门管理 数据层
- * 
+ *
  * @author wr
  */
-public interface DeptMapper
-{
+public interface DeptMapper {
 
     /**
      * 查询物业树结构信息
-     * @param deptId 当前登陆人所在部门
+     *
+     * @param deptId   当前登陆人所在部门
      * @param deptType 数据类型 all：查询10、11的数据；10：查询10的数据；11：查询11的数据
      * @return java.util.List<com.wr.remote.domain.SysDept>
      */
@@ -23,6 +23,7 @@ public interface DeptMapper
 
     /**
      * 查询部门树结构信息
+     *
      * @param parentId
      * @return java.util.List<com.wr.remote.domain.SysDept>
      */
@@ -30,7 +31,7 @@ public interface DeptMapper
 
     /**
      * 查询部门管理数据
-     * 
+     *
      * @param dept 部门信息
      * @return 部门信息集合
      */
@@ -72,7 +73,7 @@ public interface DeptMapper
 
     /**
      * 根据ID查询所有子部门
-     * 
+     *
      * @param deptId 部门ID
      * @return 部门列表
      */
@@ -80,7 +81,7 @@ public interface DeptMapper
 
     /**
      * 根据ID查询所有子部门（正常状态）
-     * 
+     *
      * @param deptId 部门ID
      * @return 子部门数
      */
@@ -89,7 +90,7 @@ public interface DeptMapper
 
     /**
      * 新增部门信息
-     * 
+     *
      * @param dept 部门信息
      * @return 结果
      */
@@ -97,7 +98,7 @@ public interface DeptMapper
 
     /**
      * 修改部门信息
-     * 
+     *
      * @param dept 部门信息
      * @return 结果
      */
@@ -105,14 +106,14 @@ public interface DeptMapper
 
     /**
      * 修改所在部门正常状态
-     * 
+     *
      * @param deptIds 部门ID组
      */
     public void updateDeptStatusNormal(Long[] deptIds);
 
     /**
      * 修改子元素关系
-     * 
+     *
      * @param depts 子元素
      * @return 结果
      */
@@ -120,7 +121,7 @@ public interface DeptMapper
 
     /**
      * 删除部门管理信息
-     * 
+     *
      * @param deptId 部门ID
      * @return 结果
      */
