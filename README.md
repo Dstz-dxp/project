@@ -10,7 +10,7 @@
 </div>
 
 <div align="center" >
-    <a href="https://www.sdyingfeng.cn">
+    <a href="https://www.sdyingfeng.com">
         <img src="https://img.shields.io/badge/Licence-apache2.0-green.svg?style=flat" />
     </a>
     <a href="https://www.sdyingfeng.cn">
