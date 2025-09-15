@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/YFCommunity.iml" filepath="$PROJECT_DIR$/.idea/YFCommunity.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-api/api-base/api-base.iml" filepath="$PROJECT_DIR$/admin/wr-api/api-base/api-base.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-api/api-device/api-device.iml" filepath="$PROJECT_DIR$/admin/wr-api/api-device/api-device.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-api/api-estate/api-estate.iml" filepath="$PROJECT_DIR$/admin/wr-api/api-estate/api-estate.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-api/api-owner/api-owner.iml" filepath="$PROJECT_DIR$/admin/wr-api/api-owner/api-owner.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-api/api-payment/api-payment.iml" filepath="$PROJECT_DIR$/admin/wr-api/api-payment/api-payment.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-common/common-core/common-core.iml" filepath="$PROJECT_DIR$/admin/wr-common/common-core/common-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-common/common-customize/common-customize.iml" filepath="$PROJECT_DIR$/admin/wr-common/common-customize/common-customize.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-common/common-datascope/common-datascope.iml" filepath="$PROJECT_DIR$/admin/wr-common/common-datascope/common-datascope.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-common/common-datasource/common-datasource.iml" filepath="$PROJECT_DIR$/admin/wr-common/common-datasource/common-datasource.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-common/common-log/common-log.iml" filepath="$PROJECT_DIR$/admin/wr-common/common-log/common-log.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-common/common-payment/common-payment.iml" filepath="$PROJECT_DIR$/admin/wr-common/common-payment/common-payment.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-common/common-redis/common-redis.iml" filepath="$PROJECT_DIR$/admin/wr-common/common-redis/common-redis.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-common/common-security/common-security.iml" filepath="$PROJECT_DIR$/admin/wr-common/common-security/common-security.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-common/common-swagger/common-swagger.iml" filepath="$PROJECT_DIR$/admin/wr-common/common-swagger/common-swagger.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/community.iml" filepath="$PROJECT_DIR$/admin/community.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-modules/modules-aiot/modules-aiot.iml" filepath="$PROJECT_DIR$/admin/wr-modules/modules-aiot/modules-aiot.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-modules/modules-estate/modules-estate.iml" filepath="$PROJECT_DIR$/admin/wr-modules/modules-estate/modules-estate.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-modules/modules-file/modules-file.iml" filepath="$PROJECT_DIR$/admin/wr-modules/modules-file/modules-file.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-modules/modules-govern/modules-govern.iml" filepath="$PROJECT_DIR$/admin/wr-modules/modules-govern/modules-govern.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-modules/modules-job/modules-job.iml" filepath="$PROJECT_DIR$/admin/wr-modules/modules-job/modules-job.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-modules/modules-payment/modules-payment.iml" filepath="$PROJECT_DIR$/admin/wr-modules/modules-payment/modules-payment.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-modules/modules-system/modules-system.iml" filepath="$PROJECT_DIR$/admin/wr-modules/modules-system/modules-system.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-modules/modules-work/modules-work.iml" filepath="$PROJECT_DIR$/admin/wr-modules/modules-work/modules-work.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-remote/remote-pay/remote-pay.iml" filepath="$PROJECT_DIR$/admin/wr-remote/remote-pay/remote-pay.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-remote/remote-system/remote-system.iml" filepath="$PROJECT_DIR$/admin/wr-remote/remote-system/remote-system.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-visual/visual-monitor/visual-monitor.iml" filepath="$PROJECT_DIR$/admin/wr-visual/visual-monitor/visual-monitor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-api/wr-api.iml" filepath="$PROJECT_DIR$/admin/wr-api/wr-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-auth/wr-auth.iml" filepath="$PROJECT_DIR$/admin/wr-auth/wr-auth.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-common/wr-common.iml" filepath="$PROJECT_DIR$/admin/wr-common/wr-common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-gateway/wr-gateway.iml" filepath="$PROJECT_DIR$/admin/wr-gateway/wr-gateway.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-modules/wr-modules.iml" filepath="$PROJECT_DIR$/admin/wr-modules/wr-modules.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-remote/wr-remote.iml" filepath="$PROJECT_DIR$/admin/wr-remote/wr-remote.iml" />
+      <module fileurl="file://$PROJECT_DIR$/admin/wr-visual/wr-visual.iml" filepath="$PROJECT_DIR$/admin/wr-visual/wr-visual.iml" />
+    </modules>
+  </component>
+</project>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="remote-system" />
+        <module name="modules-govern" />
+        <module name="api-base" />
+        <module name="common-redis" />
+        <module name="visual-monitor" />
+        <module name="modules-work" />
+        <module name="modules-system" />
+        <module name="api-payment" />
+        <module name="modules-payment" />
+        <module name="common-swagger" />
+        <module name="remote-pay" />
+        <module name="common-security" />
+        <module name="api-estate" />
+        <module name="common-customize" />
+        <module name="common-log" />
+        <module name="common-datascope" />
+        <module name="api-device" />
+        <module name="wr-auth" />
+        <module name="common-payment" />
+        <module name="modules-aiot" />
+        <module name="common-datasource" />
+        <module name="modules-job" />
+        <module name="modules-estate" />
+        <module name="modules-file" />
+        <module name="wr-gateway" />
+        <module name="api-owner" />
+        <module name="common-core" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="17">
+      <module name="api-base" target="1.8" />
+      <module name="api-device" target="1.8" />
+      <module name="api-estate" target="1.8" />
+      <module name="api-owner" target="1.8" />
+      <module name="api-payment" target="1.8" />
+      <module name="common-core" target="1.8" />
+      <module name="common-customize" target="1.8" />
+      <module name="common-datascope" target="1.8" />
+      <module name="common-datasource" target="1.8" />
+      <module name="common-log" target="1.8" />
+      <module name="common-payment" target="1.8" />
+      <module name="common-redis" target="1.8" />
+      <module name="common-security" target="1.8" />
+      <module name="common-swagger" target="1.8" />
+      <module name="community" target="1.8" />
+      <module name="modules-aiot" target="1.8" />
+      <module name="modules-estate" target="1.8" />
+      <module name="modules-file" target="1.8" />
+      <module name="modules-govern" target="1.8" />
+      <module name="modules-job" target="1.8" />
+      <module name="modules-payment" target="1.8" />
+      <module name="modules-system" target="1.8" />
+      <module name="modules-work" target="1.8" />
+      <module name="remote-pay" target="1.8" />
+      <module name="remote-system" target="1.8" />
+      <module name="visual-monitor" target="1.8" />
+      <module name="wr-api" target="1.8" />
+      <module name="wr-auth" target="1.8" />
+      <module name="wr-common" target="1.8" />
+      <module name="wr-gateway" target="1.8" />
+      <module name="wr-modules" target="1.8" />
+      <module name="wr-remote" target="1.8" />
+      <module name="wr-visual" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
